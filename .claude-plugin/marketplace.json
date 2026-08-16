@@ -1,0 +1,24 @@
+{
+  "name": "saasie",
+  "owner": {
+    "name": "Saasie",
+    "email": "hello@saasie.io"
+  },
+  "metadata": {
+    "description": "Skills for building, deploying and changing a Saasie.",
+    "version": "0.1.0"
+  },
+  "plugins": [
+    {
+      "name": "saasie",
+      "source": "./",
+      "description": "Build, deploy and change small web apps on Saasie — the platform contract, the blueprint, the batteries, and the failures that only happen on a rolling update.",
+      "author": {
+        "name": "Saasie",
+        "email": "hello@saasie.io"
+      },
+      "homepage": "https://saasie.io",
+      "category": "deployment"
+    }
+  ]
+}

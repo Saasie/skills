@@ -1,0 +1,11 @@
+{
+  "name": "saasie",
+  "description": "Build, deploy and change small web apps on Saasie — the platform contract, the blueprint, the batteries, and the failures that only happen on a rolling update.",
+  "version": "0.1.0",
+  "author": {
+    "name": "Saasie",
+    "email": "hello@saasie.io"
+  },
+  "homepage": "https://saasie.io",
+  "keywords": ["saasie", "deploy", "hosting", "kubernetes", "postgres"]
+}
